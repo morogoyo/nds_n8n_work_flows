@@ -1,2 +1,17 @@
+# Environment variables
 .env
+
+# n8n data (contains credentials)
+n8n_data/
+
+# Database
+*.sqlite
+*.db
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
 
